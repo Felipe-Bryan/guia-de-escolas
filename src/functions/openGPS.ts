@@ -7,7 +7,9 @@ export function openGPS(school: SchoolType) {
     const geoUrl = `geo:${school.latitude},${school.longitude}?q=${encodeURIComponent(
       school.name || `${school.latitude},${school.longitude}`
     )}`;
+
     window.location.href = geoUrl;
+
     return;
   }
 
